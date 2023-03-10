@@ -30,7 +30,6 @@ To manually build the most recent release package, please complete the following
 
 1. cd ~/Downloads && git clone https://github.com/odf-community/ASADT.git
 2. cd ASADT
-3. chmod +x builder.sh
-4. bash builder.sh
-5. Complete on-screen prompts.
-6. DONE!
+3. sudo bash builder.sh
+4. Complete on-screen prompts.
+5. DONE!
